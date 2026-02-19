@@ -1,0 +1,22 @@
+   body {
+            display: flex;
+            height: 100vh;
+        }
+
+        .flag {
+            width: 450px;
+            height: 300px;
+            border: 2px solid black;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .blue {
+            background-color: #0057B7;
+            height: 50%;
+        }
+
+        .yellow {
+            background-color: #FFD700;
+            height: 50%;
+        }
